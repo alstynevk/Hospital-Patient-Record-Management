@@ -1,0 +1,26 @@
+diagnosis_code,icd10_code,clinical_diagnosis,severity_tier
+diagnosis_10,I21.9,Acute Myocardial Infarction,High
+diagnosis_15,G40.9,Epilepsy & Seizure Disorder,Moderate
+diagnosis_19,M17.1,Primary Osteoarthritis Knee,Low
+diagnosis_2,E11.9,Type 2 Diabetes Mellitus,Moderate
+diagnosis_23,C34.9,Malignant Neoplasm of Bronchus,Critical
+diagnosis_28,J44.1,COPD with Acute Exacerbation,High
+diagnosis_32,I10,Essential Hypertension,Low
+diagnosis_36,J18.9,Community-Acquired Pneumonia,Moderate
+diagnosis_41,K35.8,Acute Appendicitis,Moderate
+diagnosis_45,N18.9,Chronic Kidney Disease,High
+diagnosis_49,I63.9,Cerebral Infarction (Stroke),Critical
+diagnosis_54,S72.0,Fracture of Neck of Femur,High
+diagnosis_58,I21.9,Acute Myocardial Infarction,High
+diagnosis_6,G40.9,Epilepsy & Seizure Disorder,Moderate
+diagnosis_62,M17.1,Primary Osteoarthritis Knee,Low
+diagnosis_63,E11.9,Type 2 Diabetes Mellitus,Moderate
+diagnosis_67,C34.9,Malignant Neoplasm of Bronchus,Critical
+diagnosis_71,J44.1,COPD with Acute Exacerbation,High
+diagnosis_75,I10,Essential Hypertension,Low
+diagnosis_76,J18.9,Community-Acquired Pneumonia,Moderate
+diagnosis_80,K35.8,Acute Appendicitis,Moderate
+diagnosis_84,N18.9,Chronic Kidney Disease,High
+diagnosis_89,I63.9,Cerebral Infarction (Stroke),Critical
+diagnosis_93,S72.0,Fracture of Neck of Femur,High
+diagnosis_97,I21.9,Acute Myocardial Infarction,High

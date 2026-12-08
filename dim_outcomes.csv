@@ -1,0 +1,26 @@
+outcome_code,discharge_disposition,care_pathway,high_risk_followup
+outcome_1,Discharged - Recovered,Routine Home Discharge,No
+outcome_14,Discharged - Improved,Home with Outpatient Follow-up,No
+outcome_18,Transferred - Rehab,Post-Acute Care Facility,Yes
+outcome_22,Readmission Flagged,30-Day High-Risk Monitoring,Yes
+outcome_27,Discharged - Stable,Medication Management Plan,No
+outcome_31,Discharged - Recovered,Routine Home Discharge,No
+outcome_35,Discharged - Improved,Home with Outpatient Follow-up,No
+outcome_40,Transferred - Rehab,Post-Acute Care Facility,Yes
+outcome_44,Readmission Flagged,30-Day High-Risk Monitoring,Yes
+outcome_48,Discharged - Stable,Medication Management Plan,No
+outcome_49,Discharged - Recovered,Routine Home Discharge,No
+outcome_5,Discharged - Improved,Home with Outpatient Follow-up,No
+outcome_53,Transferred - Rehab,Post-Acute Care Facility,Yes
+outcome_57,Readmission Flagged,30-Day High-Risk Monitoring,Yes
+outcome_61,Discharged - Stable,Medication Management Plan,No
+outcome_62,Discharged - Recovered,Routine Home Discharge,No
+outcome_66,Discharged - Improved,Home with Outpatient Follow-up,No
+outcome_70,Transferred - Rehab,Post-Acute Care Facility,Yes
+outcome_75,Readmission Flagged,30-Day High-Risk Monitoring,Yes
+outcome_79,Discharged - Stable,Medication Management Plan,No
+outcome_83,Discharged - Recovered,Routine Home Discharge,No
+outcome_88,Discharged - Improved,Home with Outpatient Follow-up,No
+outcome_9,Transferred - Rehab,Post-Acute Care Facility,Yes
+outcome_92,Readmission Flagged,30-Day High-Risk Monitoring,Yes
+outcome_96,Discharged - Stable,Medication Management Plan,No

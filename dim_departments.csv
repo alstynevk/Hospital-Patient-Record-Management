@@ -1,0 +1,26 @@
+department_code,clinical_department,department_head,ward_location,standard_daily_rate_usd
+department_0,Cardiology,Dr. R. Deshmukh,Block A - Floor 2,450.0
+department_13,Neurology,Dr. S. Kulkarni,Block B - Floor 3,520.0
+department_17,Orthopedics,Dr. M. Nair,Block A - Floor 1,380.0
+department_22,General Medicine,Dr. A. Sharma,Main Wing - Ground,250.0
+department_26,Oncology,Dr. P. Menon,Block C - Floor 4,680.0
+department_30,Pulmonology,Dr. K. Iyer,Block B - Floor 2,410.0
+department_35,Cardiology,Dr. R. Deshmukh,Block A - Floor 2,450.0
+department_39,Neurology,Dr. S. Kulkarni,Block B - Floor 3,520.0
+department_4,Orthopedics,Dr. M. Nair,Block A - Floor 1,380.0
+department_43,General Medicine,Dr. A. Sharma,Main Wing - Ground,250.0
+department_48,Oncology,Dr. P. Menon,Block C - Floor 4,680.0
+department_52,Pulmonology,Dr. K. Iyer,Block B - Floor 2,410.0
+department_56,Cardiology,Dr. R. Deshmukh,Block A - Floor 2,450.0
+department_61,Neurology,Dr. S. Kulkarni,Block B - Floor 3,520.0
+department_65,Orthopedics,Dr. M. Nair,Block A - Floor 1,380.0
+department_69,General Medicine,Dr. A. Sharma,Main Wing - Ground,250.0
+department_70,Oncology,Dr. P. Menon,Block C - Floor 4,680.0
+department_74,Pulmonology,Dr. K. Iyer,Block B - Floor 2,410.0
+department_78,Cardiology,Dr. R. Deshmukh,Block A - Floor 2,450.0
+department_82,Neurology,Dr. S. Kulkarni,Block B - Floor 3,520.0
+department_83,Orthopedics,Dr. M. Nair,Block A - Floor 1,380.0
+department_87,General Medicine,Dr. A. Sharma,Main Wing - Ground,250.0
+department_9,Oncology,Dr. P. Menon,Block C - Floor 4,680.0
+department_91,Pulmonology,Dr. K. Iyer,Block B - Floor 2,410.0
+department_96,Cardiology,Dr. R. Deshmukh,Block A - Floor 2,450.0

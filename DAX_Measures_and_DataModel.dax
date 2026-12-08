@@ -1,0 +1,62 @@
+// ============================================================================
+// PROJECT: Hospital Patient Admissions & Revenue Analytics (Power BI)
+// FILE:    powerbi/DAX_Measures_and_DataModel.dax
+// DESCRIPTION: Production DAX Measures & Calculated Columns for Star Schema
+// ============================================================================
+
+// --- 1. CORE KPI MEASURES ---
+Total Admissions = DISTINCTCOUNT('Fact_PatientAdmissions'[admission_id])
+
+Unique Patients = DISTINCTCOUNT('Fact_PatientAdmissions'[patient_id])
+
+Total Billing ($) = SUM('Fact_PatientAdmissions'[billing_amount])
+
+Avg Billing per Case ($) = AVERAGE('Fact_PatientAdmissions'[billing_amount])
+
+Avg Length of Stay (Hours) = AVERAGE('Fact_PatientAdmissions'[los_hours])
+
+High-Risk Follow-Up Cases = 
+CALCULATE(
+    [Total Admissions],
+    'Dim_Outcomes'[high_risk_followup] = "Yes"
+)
+
+High-Risk Follow-Up Rate (%) = 
+DIVIDE([High-Risk Follow-Up Cases], [Total Admissions], 0)
+
+// --- 2. TIME INTELLIGENCE & RUNNING TOTALS ---
+Cumulative Billing ($) = 
+CALCULATE(
+    [Total Billing ($)],
+    FILTER(
+        ALLSELECTED('Fact_PatientAdmissions'[admit_date]),
+        'Fact_PatientAdmissions'[admit_date] <= MAX('Fact_PatientAdmissions'[admit_date])
+    )
+)
+
+MoM Billing Change (%) = 
+VAR CurrentMonthBilling = [Total Billing ($)]
+VAR PrevMonthBilling = 
+    CALCULATE(
+        [Total Billing ($)],
+        DATEADD('Fact_PatientAdmissions'[admit_date], -1, MONTH)
+    )
+RETURN
+    DIVIDE(CurrentMonthBilling - PrevMonthBilling, PrevMonthBilling, 0)
+
+// --- 3. DEPARTMENT SHARE & RANKING ---
+Department Revenue Share (%) = 
+DIVIDE(
+    [Total Billing ($)],
+    CALCULATE([Total Billing ($)], ALL('Dim_Departments'[clinical_department])),
+    0
+)
+
+Department Revenue Rank = 
+RANKX(
+    ALL('Dim_Departments'[clinical_department]),
+    [Total Billing ($)],
+    ,
+    DESC,
+    DENSE
+)

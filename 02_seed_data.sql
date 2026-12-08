@@ -1,0 +1,111 @@
+USE HospitalAnalyticsDB;
+GO
+
+-- Insert Dimension: Departments
+INSERT INTO dbo.Dim_Departments VALUES ('department_0', 'Cardiology', 'Dr. R. Deshmukh', 'Block A - Floor 2', 450.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_13', 'Neurology', 'Dr. S. Kulkarni', 'Block B - Floor 3', 520.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_17', 'Orthopedics', 'Dr. M. Nair', 'Block A - Floor 1', 380.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_22', 'General Medicine', 'Dr. A. Sharma', 'Main Wing - Ground', 250.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_26', 'Oncology', 'Dr. P. Menon', 'Block C - Floor 4', 680.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_30', 'Pulmonology', 'Dr. K. Iyer', 'Block B - Floor 2', 410.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_35', 'Cardiology', 'Dr. R. Deshmukh', 'Block A - Floor 2', 450.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_39', 'Neurology', 'Dr. S. Kulkarni', 'Block B - Floor 3', 520.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_4', 'Orthopedics', 'Dr. M. Nair', 'Block A - Floor 1', 380.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_43', 'General Medicine', 'Dr. A. Sharma', 'Main Wing - Ground', 250.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_48', 'Oncology', 'Dr. P. Menon', 'Block C - Floor 4', 680.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_52', 'Pulmonology', 'Dr. K. Iyer', 'Block B - Floor 2', 410.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_56', 'Cardiology', 'Dr. R. Deshmukh', 'Block A - Floor 2', 450.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_61', 'Neurology', 'Dr. S. Kulkarni', 'Block B - Floor 3', 520.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_65', 'Orthopedics', 'Dr. M. Nair', 'Block A - Floor 1', 380.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_69', 'General Medicine', 'Dr. A. Sharma', 'Main Wing - Ground', 250.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_70', 'Oncology', 'Dr. P. Menon', 'Block C - Floor 4', 680.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_74', 'Pulmonology', 'Dr. K. Iyer', 'Block B - Floor 2', 410.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_78', 'Cardiology', 'Dr. R. Deshmukh', 'Block A - Floor 2', 450.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_82', 'Neurology', 'Dr. S. Kulkarni', 'Block B - Floor 3', 520.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_83', 'Orthopedics', 'Dr. M. Nair', 'Block A - Floor 1', 380.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_87', 'General Medicine', 'Dr. A. Sharma', 'Main Wing - Ground', 250.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_9', 'Oncology', 'Dr. P. Menon', 'Block C - Floor 4', 680.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_91', 'Pulmonology', 'Dr. K. Iyer', 'Block B - Floor 2', 410.00);
+INSERT INTO dbo.Dim_Departments VALUES ('department_96', 'Cardiology', 'Dr. R. Deshmukh', 'Block A - Floor 2', 450.00);
+
+-- Insert Dimension: Diagnoses
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_10', 'I21.9', 'Acute Myocardial Infarction', 'High');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_15', 'G40.9', 'Epilepsy & Seizure Disorder', 'Moderate');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_19', 'M17.1', 'Primary Osteoarthritis Knee', 'Low');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_2', 'E11.9', 'Type 2 Diabetes Mellitus', 'Moderate');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_23', 'C34.9', 'Malignant Neoplasm of Bronchus', 'Critical');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_28', 'J44.1', 'COPD with Acute Exacerbation', 'High');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_32', 'I10', 'Essential Hypertension', 'Low');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_36', 'J18.9', 'Community-Acquired Pneumonia', 'Moderate');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_41', 'K35.8', 'Acute Appendicitis', 'Moderate');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_45', 'N18.9', 'Chronic Kidney Disease', 'High');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_49', 'I63.9', 'Cerebral Infarction (Stroke)', 'Critical');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_54', 'S72.0', 'Fracture of Neck of Femur', 'High');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_58', 'I21.9', 'Acute Myocardial Infarction', 'High');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_6', 'G40.9', 'Epilepsy & Seizure Disorder', 'Moderate');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_62', 'M17.1', 'Primary Osteoarthritis Knee', 'Low');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_63', 'E11.9', 'Type 2 Diabetes Mellitus', 'Moderate');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_67', 'C34.9', 'Malignant Neoplasm of Bronchus', 'Critical');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_71', 'J44.1', 'COPD with Acute Exacerbation', 'High');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_75', 'I10', 'Essential Hypertension', 'Low');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_76', 'J18.9', 'Community-Acquired Pneumonia', 'Moderate');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_80', 'K35.8', 'Acute Appendicitis', 'Moderate');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_84', 'N18.9', 'Chronic Kidney Disease', 'High');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_89', 'I63.9', 'Cerebral Infarction (Stroke)', 'Critical');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_93', 'S72.0', 'Fracture of Neck of Femur', 'High');
+INSERT INTO dbo.Dim_Diagnoses VALUES ('diagnosis_97', 'I21.9', 'Acute Myocardial Infarction', 'High');
+
+-- Insert Dimension: Outcomes
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_1', 'Discharged - Recovered', 'Routine Home Discharge', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_14', 'Discharged - Improved', 'Home with Outpatient Follow-up', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_18', 'Transferred - Rehab', 'Post-Acute Care Facility', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_22', 'Readmission Flagged', '30-Day High-Risk Monitoring', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_27', 'Discharged - Stable', 'Medication Management Plan', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_31', 'Discharged - Recovered', 'Routine Home Discharge', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_35', 'Discharged - Improved', 'Home with Outpatient Follow-up', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_40', 'Transferred - Rehab', 'Post-Acute Care Facility', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_44', 'Readmission Flagged', '30-Day High-Risk Monitoring', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_48', 'Discharged - Stable', 'Medication Management Plan', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_49', 'Discharged - Recovered', 'Routine Home Discharge', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_5', 'Discharged - Improved', 'Home with Outpatient Follow-up', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_53', 'Transferred - Rehab', 'Post-Acute Care Facility', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_57', 'Readmission Flagged', '30-Day High-Risk Monitoring', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_61', 'Discharged - Stable', 'Medication Management Plan', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_62', 'Discharged - Recovered', 'Routine Home Discharge', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_66', 'Discharged - Improved', 'Home with Outpatient Follow-up', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_70', 'Transferred - Rehab', 'Post-Acute Care Facility', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_75', 'Readmission Flagged', '30-Day High-Risk Monitoring', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_79', 'Discharged - Stable', 'Medication Management Plan', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_83', 'Discharged - Recovered', 'Routine Home Discharge', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_88', 'Discharged - Improved', 'Home with Outpatient Follow-up', 'No');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_9', 'Transferred - Rehab', 'Post-Acute Care Facility', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_92', 'Readmission Flagged', '30-Day High-Risk Monitoring', 'Yes');
+INSERT INTO dbo.Dim_Outcomes VALUES ('outcome_96', 'Discharged - Stable', 'Medication Management Plan', 'No');
+
+-- Insert Fact: Patient Admissions
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1000', 'PAT-1000', '2026-01-01', '2026-01-01', 'department_70', 'diagnosis_63', 1098, 'outcome_49', 99.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1001', 'PAT-1001', '2026-02-02', '2026-02-02', 'department_83', 'diagnosis_76', 1022, 'outcome_62', 15.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1002', 'PAT-1002', '2026-03-03', '2026-03-03', 'department_96', 'diagnosis_89', 1072, 'outcome_75', 32.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1003', 'PAT-1003', '2026-04-04', '2026-04-04', 'department_9', 'diagnosis_2', 1148, 'outcome_88', 48.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1004', 'PAT-1004', '2026-05-05', '2026-05-05', 'department_22', 'diagnosis_15', 1250, 'outcome_1', 65.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1005', 'PAT-1005', '2026-06-06', '2026-06-06', 'department_35', 'diagnosis_28', 1378, 'outcome_14', 81.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1006', 'PAT-1006', '2026-07-07', '2026-07-07', 'department_48', 'diagnosis_41', 1532, 'outcome_27', 98.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1007', 'PAT-1007', '2026-08-08', '2026-08-08', 'department_61', 'diagnosis_54', 1712, 'outcome_40', 114.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1008', 'PAT-1008', '2026-09-09', '2026-09-09', 'department_74', 'diagnosis_67', 1018, 'outcome_53', 31.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1009', 'PAT-1009', '2026-01-10', '2026-01-10', 'department_87', 'diagnosis_80', 1150, 'outcome_66', 47.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1010', 'PAT-1010', '2026-02-11', '2026-02-11', 'department_0', 'diagnosis_93', 1308, 'outcome_79', 64.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1011', 'PAT-1011', '2026-03-12', '2026-03-12', 'department_13', 'diagnosis_6', 1492, 'outcome_92', 80.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1012', 'PAT-1012', '2026-04-13', '2026-04-13', 'department_26', 'diagnosis_19', 1702, 'outcome_5', 97.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1013', 'PAT-1013', '2026-05-14', '2026-05-14', 'department_39', 'diagnosis_32', 1938, 'outcome_18', 113.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1014', 'PAT-1014', '2026-06-15', '2026-06-15', 'department_52', 'diagnosis_45', 2200, 'outcome_31', 130.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1015', 'PAT-1015', '2026-07-16', '2026-07-16', 'department_65', 'diagnosis_58', 2488, 'outcome_44', 146.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1016', 'PAT-1016', '2026-08-17', '2026-08-17', 'department_78', 'diagnosis_71', 1102, 'outcome_57', 63.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1017', 'PAT-1017', '2026-09-18', '2026-09-18', 'department_91', 'diagnosis_84', 1342, 'outcome_70', 79.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1018', 'PAT-1018', '2026-01-19', '2026-01-19', 'department_4', 'diagnosis_97', 1608, 'outcome_83', 96.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1019', 'PAT-1019', '2026-02-20', '2026-02-20', 'department_17', 'diagnosis_10', 1900, 'outcome_96', 112.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1020', 'PAT-1020', '2026-03-21', '2026-03-21', 'department_30', 'diagnosis_23', 2218, 'outcome_9', 129.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1021', 'PAT-1021', '2026-04-22', '2026-04-22', 'department_43', 'diagnosis_36', 2562, 'outcome_22', 145.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1022', 'PAT-1022', '2026-05-23', '2026-05-23', 'department_56', 'diagnosis_49', 2932, 'outcome_35', 162.00);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1023', 'PAT-1023', '2026-06-24', '2026-06-24', 'department_69', 'diagnosis_62', 3328, 'outcome_48', 178.50);
+INSERT INTO dbo.Fact_PatientAdmissions VALUES ('ADM-1024', 'PAT-1024', '2026-07-25', '2026-07-25', 'department_82', 'diagnosis_75', 1250, 'outcome_61', 95.00);
+GO
